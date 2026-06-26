@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🗣️ Speaking Practice - IELTS Academy Pro</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .speaking-container {
+            max-width: 700px;
+            margin: 30px auto;
+        }
+        .topic-header {
+            background-color: #f0f9ff;
+            border-left: 5px solid #0284c7;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+        /* กล่องสถานีอัดเสียง */
+        .recorder-box {
+            background: #1e293b;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 30px 0;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+        .record-btn {
+            background-color: #ef4444;
+            color: white;
+            border: none;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+        }
+        /* เอฟเฟกต์ปุ่มกะพริบตอนอัดเสียง */
+        .record-btn.recording {
+            background-color: #dc2626;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(239, 68, 68, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+        }
+        .status-text {
+            font-size: 1.2rem;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        .timer {
+            font-size: 2rem;
+            font-family: monospace;
+            margin-top: 10px;
+            color: #38bdf8;
+        }
+        #audio-playback {
+            margin-top: 20px;
+            width: 100%;
+            max-width: 300px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- เมนูด้านบน -->
+    <nav class="navbar">
+        <div class="logo">🎓 IELTS Academy</div>
+        <ul class="menu">
+            <li><a href="../index.html">หน้าแรก</a></li>
+            <li><a href="roadmap.html">Roadmap</a></li>
+            <li><a href="vocabulary.html">Vocabulary</a></li>
+            <li><a href="listening.html">Listening</a></li>
+            <li><a href="reading.html">Reading</a></li>
+            <li><a href="writing.html">Writing</a></li>
+            <li><a href="speaking.html" class="active">Speaking</a></li>
+        </ul>
+    </nav>
+
+    <div class="container speaking-container">
+        <div class="card">
+            <h1>🗣️ IELTS Speaking Interview Simulation</h1>
+            <p style="color: #64748b; margin-bottom: 25px;">ลองอ่านคำถามข้อสอบพาร์ทพูดด้านล่าง แล้วกดปุ่มไมโครโฟนสีแดงเพื่ออัดเสียงซ้อมตอบ</p>
+
+            <!-- กล่องคำถามสอบพูด -->
+            <div class="topic-header">
+                <h3>💬 Part 1: Introduction & Familiar Topics</h3>
+                <p style="margin-top: 5px; font-size: 1.1rem; color: #1e3a8a;"><strong>"Let's talk about your hometown. Where is your hometown located, and what do you like most about living there?"</strong></p>
+            </div>
+
+            <!-- โซนบันทึกเสียงห้องสอบจำลอง -->
+            <div class="recorder-box">
+                <button id="record-button" class="record-btn">🎤</button>
+                <div id="status-label" class="status-text">พร้อมสำหรับบันทึกเสียง</div>
+                <div id="timer-display" class="timer">00:00</div>
+                
+                <!-- ตัวเล่นเสียงย้อนหลังหลังจากพูดเสร็จ -->
+                <center>
+                    <audio id="audio-playback" controls></audio>
+                </center>
+            </div>
+
+            <div class="card" style="background-color: #f8fafc; border: 1px solid #e2e8f0;">
+                <h4>💡 Tips สำหรับหัวข้อนี้:</h4>
+                <ul style="margin-left: 20px; margin-top: 10px; color: #475569;">
+                    <li>พยายามตอบให้ยาวกว่าใช่หรือไม่ (ให้เหตุผลประกอบ 2-3 ประโยค)</li>
+                    <li>ใช้คำศัพท์ที่หลากหลาย เช่น แทนที่จะพูดว่า "nice town" ให้เปลี่ยนเป็น "picturesque city" หรือ "vibrant neighborhood"</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 IELTS Academy Pro. All Rights Reserved.</p>
+    </footer>
+
+    <script src="../js/speaking.js"></script>
+</body>
+</html>

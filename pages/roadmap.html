@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🗺️ Learning Roadmap - IELTS Academy Pro</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .roadmap-container {
+            max-width: 850px;
+            margin: 30px auto;
+        }
+        /* ดีไซน์ไทม์ไลน์เส้นทาง */
+        .timeline {
+            position: relative;
+            border-left: 4px solid #2563eb;
+            padding-left: 30px;
+            margin-left: 20px;
+            margin-top: 30px;
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 40px;
+        }
+        /* จุดวงกลมบนเส้นไทม์ไลน์ */
+        .timeline-dot {
+            position: absolute;
+            left: -42px;
+            top: 5px;
+            background: #2563eb;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: bold;
+            box-shadow: 0 0 0 4px #f4f6f9;
+        }
+        .timeline-item.completed .timeline-dot {
+            background: #10b981; /* เปลี่ยนเป็นสีเขียวถ้าสำเร็จแล้ว */
+        }
+        .timeline-item.completed {
+            border-left-color: #10b981;
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 10px;
+            font-size: 0.8rem;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        .badge-done { background-color: #d1fae5; color: #065f46; }
+        .badge-current { background-color: #e0f2fe; color: #0369a1; }
+        .badge-lock { background-color: #e2e8f0; color: #475569; }
+        
+        .roadmap-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .btn-sm {
+            padding: 6px 12px;
+            font-size: 0.9rem;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- เมนูด้านบน -->
+    <nav class="navbar">
+        <div class="logo">🎓 IELTS Academy</div>
+        <ul class="menu">
+            <li><a href="../index.html">หน้าแรก</a></li>
+            <li><a href="roadmap.html" class="active">Roadmap</a></li>
+            <li><a href="vocabulary.html">Vocabulary</a></li>
+            <li><a href="listening.html">Listening</a></li>
+            <li><a href="reading.html">Reading</a></li>
+            <li><a href="writing.html">Writing</a></li>
+            <li><a href="speaking.html">Speaking</a></li>
+        </ul>
+    </nav>
+
+    <div class="container roadmap-container">
+        <div class="card">
+            <h1>🗺️ IELTS Preparation Roadmap</h1>
+            <p style="color: #64748b;">แผนการเรียนแบบทีละขั้นเพื่อไต่ระดับคะแนนจากพื้นฐานสู่ Band 7.0+ ภายใน 12 สัปดาห์</p>
+
+            <!-- เริ่มต้นเส้นไทม์ไลน์ -->
+            <div class="timeline">
+                
+                <!-- สัปดาห์ที่ 1-4 -->
+                <div class="timeline-item completed">
+                    <div class="timeline-dot">✓</div>
+                    <span class="badge badge-done">สำเร็จแล้ว</span>
+                    <h3>สัปดาห์ที่ 1-4: ปรับพื้นฐานคำศัพท์ & แกรมมาร์</h3>
+                    <p style="color: #475569; margin-top: 5px;">เน้นการสะสมคลังคำศัพท์วิชาการ (Academic Words) ที่ออกสอบบ่อย และทำความคุ้นเคยกับสำเนียงพาร์ทฟัง</p>
+                    <div class="roadmap-actions">
+                        <a href="vocabulary.html" class="btn btn-sm">ทบทวนคำศัพท์</a>
+                    </div>
+                </div>
+
+                <!-- สัปดาห์ที่ 5-8 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot">2</div>
+                    <span class="badge badge-current">กำลังเรียนอยู่</span>
+                    <h3>สัปดาห์ที่ 5-8: เจาะลึกเทคนิคเทคนิคและทำแบบฝึกหัดแยกพาร์ท</h3>
+                    <p style="color: #475569; margin-top: 5px;">ฝึกทักษะการอ่านแบบ Skimming/Scanning และเรียนรู้โครงสร้างการเขียน Essay รวมถึงการทำข้อสอบพาร์ทฟัง</p>
+                    <div class="roadmap-actions">
+                        <a href="listening.html" class="btn btn-sm" style="background-color: #0284c7;">ฝึกพาร์ทฟัง</a>
+                        <a href="reading.html" class="btn btn-sm" style="background-color: #0284c7;">ฝึกพาร์ทอ่าน</a>
+                    </div>
+                </div>
+
+                <!-- สัปดาห์ที่ 9-12 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot">3</div>
+                    <span class="badge badge-lock">ล็อกอยู่</span>
+                    <h3>สัปดาห์ที่ 9-12: ตะลุยโจทย์เสมือนจริง (Mock Test)</h3>
+                    <p style="color: #475569; margin-top: 5px;">ฝึกทำข้อสอบจับเวลาจริงเพื่อลดความตื่นเต้น และเน้นรีดคะแนนพาร์ท Writing & Speaking ขั้นสูง</p>
+                    <div class="roadmap-actions">
+                        <a href="writing.html" class="btn btn-sm" style="background-color: #64748b;">ฝึกพาร์ทเขียน</a>
+                        <a href="speaking.html" class="btn btn-sm" style="background-color: #64748b;">ฝึกพาร์ทพูด</a>
+                    </div>
+                </div>
+
+            </div>
+            <!-- สิ้นสุดเส้นไทม์ไลน์ -->
+
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 IELTS Academy Pro. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

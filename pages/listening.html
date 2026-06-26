@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎧 Listening Practice - IELTS Academy Pro</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .listening-container {
+            max-width: 750px;
+            margin: 30px auto;
+        }
+        .audio-box {
+            background: #f8fafc;
+            border: 2px dashed #cbd5e1;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .audio-mock-player {
+            width: 100%;
+            max-width: 400px;
+            margin: 15px auto;
+        }
+        .question-block {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .question-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+            color: #1e3a8a;
+        }
+        .options-list {
+            list-style: none;
+            padding-left: 5px;
+        }
+        .options-list li {
+            margin-bottom: 10px;
+        }
+        .options-list label {
+            cursor: pointer;
+            display: inline-block;
+            padding: 6px 12px;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            width: 100%;
+            transition: background 0.2s;
+        }
+        .options-list label:hover {
+            background-color: #f1f5f9;
+        }
+        /* คลาสสไตล์เมื่อตรวจคำตอบ */
+        .correct-answer {
+            background-color: #d1fae5 !important;
+            border-color: #10b981 !important;
+            color: #065f46;
+            font-weight: bold;
+        }
+        .wrong-answer {
+            background-color: #fee2e2 !important;
+            border-color: #ef4444 !important;
+            color: #991b1b;
+        }
+        #result-box {
+            margin-top: 25px;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 1.2rem;
+            display: none;
+        }
+        .success-bg { background-color: #d1fae5; color: #065f46; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🎓 IELTS Academy</div>
+        <ul class="menu">
+            <li><a href="../index.html">หน้าแรก</a></li>
+            <li><a href="roadmap.html">Roadmap</a></li>
+            <li><a href="vocabulary.html">Vocabulary</a></li>
+            <li><a href="listening.html" class="active">Listening</a></li>
+            <li><a href="reading.html">Reading</a></li>
+            <li><a href="writing.html">Writing</a></li>
+            <li><a href="speaking.html">Speaking</a></li>
+        </ul>
+    </nav>
+
+    <div class="container listening-container">
+        <div class="card">
+            <h1>🎧 IELTS Listening Practice (Section 1)</h1>
+            <p style="color: #64748b; margin-bottom: 20px;">คำชี้แจง: ฟังคลิปเสียงสถานการณ์จำลอง แล้วเลือกคำตอบที่ถูกต้องที่สุด</p>
+
+            <div class="audio-box">
+                <h3>🔊 Audio Track 01: Hotel Booking Inquiry</h3>
+                <audio class="audio-mock-player" controls>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    เบราว์เซอร์ของคุณไม่รองรับการเล่นเสียง
+</audio>
+<p style="font-size: 0.85rem; color: #94a3b8; margin-top: 5px;">(ระบบเปลี่ยนเป็นเสียงแทร็กภาษาอังกฤษสำหรับฝึกฟังเรียบร้อยแล้วครับ)</p>
+            </div>
+
+            <form id="listening-form">
+                
+                <div class="question-block" data-correct="B">
+                    <p class="question-title">1. What type of room does the customer want to reserve?</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q1" value="A"> A) Single Standard Room</label></li>
+                        <li><label><input type="radio" name="q1" value="B"> B) Double Deluxe Suite</label></li>
+                        <li><label><input type="radio" name="q1" value="C"> C) Family Ocean View</label></li>
+                    </ul>
+                </div>
+
+                <div class="question-block" data-correct="A">
+                    <p class="question-title">2. How many nights is the customer planning to stay?</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q2" value="A"> A) 3 Nights</label></li>
+                        <li><label><input type="radio" name="q2" value="B"> B) 5 Nights</label></li>
+                        <li><label><input type="radio" name="q2" value="C"> C) 7 Nights</label></li>
+                    </ul>
+                </div>
+
+                <div class="question-block" data-correct="C">
+                    <p class="question-title">3. What additional service did the customer request?</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q3" value="A"> A) Free Car Rental</label></li>
+                        <li><label><input type="radio" name="q3" value="B"> B) Late Checkout</label></li>
+                        <li><label><input type="radio" name="q3" value="C"> C) Airport Shuttle Service</label></li>
+                    </ul>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%; padding: 12px; font-size: 1.1rem;">ส่งคำตอบและตรวจคะแนน</button>
+            </form>
+
+            <div id="result-box" class="success-bg">
+                <span id="score-text">คุณได้คะแนน 0 / 3 คะแนน</span>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 IELTS Academy Pro. All Rights Reserved.</p>
+    </footer>
+
+    <script src="../js/listening.js"></script>
+</body>
+</html>

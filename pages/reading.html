@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📖 Reading Practice - IELTS Academy Pro</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* จัดเค้าโครงหน้าจอแบบแยกซ้ายขวา */
+        .reading-workspace {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-top: 20px;
+            height: calc(100vh - 200px); /* ลบความสูงของเมนูและฟุตเตอร์ออก */
+            min-height: 500px;
+        }
+
+        /* กล่องแสดงบทความฝั่งซ้าย */
+        .passage-box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            overflow-y: auto; /* เปิดแถบเลื่อนเฉพาะฝั่งบทความ */
+            border-top: 4px solid #1e3a8a;
+        }
+
+        .passage-box p {
+            margin-bottom: 15px;
+            text-align: justify;
+            font-size: 1.05rem;
+        }
+
+        /* กล่องข้อสอบฝั่งขวา */
+        .quiz-box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            overflow-y: auto; /* เปิดแถบเลื่อนเฉพาะฝั่งข้อสอบ */
+            border-top: 4px solid #0284c7;
+        }
+
+        .question-item {
+            background: #f8fafc;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .question-text {
+            font-weight: bold;
+            color: #1e293b;
+            margin-bottom: 10px;
+        }
+
+        .radio-group label {
+            display: block;
+            background: white;
+            padding: 8px 12px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            border: 1px solid #cbd5e1;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .radio-group label:hover {
+            background: #f1f5f9;
+        }
+
+        /* ตกแต่งคลาสตรวจคำตอบ */
+        .ans-correct {
+            background: #d1fae5 !important;
+            border-color: #10b981 !important;
+            color: #065f46;
+        }
+
+        .ans-wrong {
+            background: #fee2e2 !important;
+            border-color: #ef4444 !important;
+            color: #991b1b;
+        }
+
+        #reading-result {
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-top: 15px;
+            display: none;
+            background-color: #d1fae5;
+            color: #065f46;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🎓 IELTS Academy</div>
+        <ul class="menu">
+            <li><a href="../index.html">หน้าแรก</a></li>
+            <li><a href="roadmap.html">Roadmap</a></li>
+            <li><a href="vocabulary.html">Vocabulary</a></li>
+            <li><a href="listening.html">Listening</a></li>
+            <li><a href="reading.html" class="active">Reading</a></li>
+            <li><a href="writing.html">Writing</a></li>
+            <li><a href="speaking.html">Speaking</a></li>
+        </ul>
+    </nav>
+
+    <div class="container" style="max-width: 1200px;">
+        <h1 style="color: #1e3a8a;">📖 IELTS Reading Practice</h1>
+        <p style="color: #64748b;">ลองฝึกอ่านบทความวิชาการทางด้านซ้าย และเลือกตอบคำถามที่ถูกต้องทางด้านขวา</p>
+
+        <div class="reading-workspace">
+            
+            <div class="passage-box">
+                <h2>The Rise of Automation in Modern Industry</h2>
+                <hr style="margin: 15px 0; border: 0; border-top: 1px solid #e2e8f0;">
+                <p><strong>Paragraph 1:</strong> Automation and artificial intelligence (AI) are fundamentally changing the global job market. In industries such as mining, manufacturing, and logistics, autonomous systems have significantly increased productivity while reducing human exposure to hazardous environments. For instance, remote-controlled drilling rigs and automated haulage trucks are now standard in Australian mining operations.</p>
+                <p><strong>Paragraph 2:</strong> However, this transition raises crucial economic concerns regarding workforce displacement. While proponents argue that automation creates high-skilled positions in technical support, software engineering, and systems maintenance, critics point out that entry-level manual labor opportunities are rapidly declining.</p>
+                <p><strong>Paragraph 3:</strong> To mitigate the risks of unemployment, experts suggest that governments and corporations must invest heavily in retraining programs. Reskilling workers to understand automated monitoring software and basic hardware maintenance will be beneficial for a smoother economic transition over the next decade.</p>
+            </div>
+
+            <div class="quiz-box">
+                <form id="reading-form">
+                    
+                    <div class="question-item" data-ans="A">
+                        <p class="question-text">1. According to Paragraph 1, what is a primary benefit of autonomous systems in mining?</p>
+                        <div class="radio-group">
+                            <label><input type="radio" name="rq1" value="A"> A) It reduces human exposure to dangerous environments.</label>
+                            <label><input type="radio" name="rq1" value="B"> B) It eliminates the need for any technical staff.</label>
+                            <label><input type="radio" name="rq1" value="C"> C) It lowers the cost of training programs.</label>
+                        </div>
+                    </div>
+
+                    <div class="question-item" data-ans="C">
+                        <p class="question-text">2. What is a concern raised by critics regarding the rise of automation?</p>
+                        <div class="radio-group">
+                            <label><input type="radio" name="rq2" value="A"> A) A lack of high-skilled positions like software engineering.</label>
+                            <label><input type="radio" name="rq2" value="B"> B) An increase in hazardous working conditions.</label>
+                            <label><input type="radio" name="rq2" value="C"> C) A decline in entry-level manual labor jobs.</label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%; padding: 12px; font-size: 1.1rem; margin-bottom: 15px;">ส่งคำตอบของพาร์ทการอ่าน</button>
+                </form>
+
+                <div id="reading-result">คะแนนรวมของคุณ: 0 / 2</div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 IELTS Academy Pro. All Rights Reserved.</p>
+    </footer>
+
+    <script src="../js/reading.js"></script>
+</body>
+</html>
