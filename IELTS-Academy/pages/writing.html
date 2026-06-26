@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✍️ Writing Practice - IELTS Academy Pro</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .writing-container {
+            max-width: 800px;
+            margin: 30px auto;
+        }
+        .prompt-box {
+            background-color: #fffbeb;
+            border-left: 5px solid #f59e0b;
+            padding: 20px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+        }
+        .prompt-box h3 {
+            color: #b45309;
+            margin-bottom: 10px;
+        }
+        .textarea-input {
+            width: 100%;
+            height: 350px;
+            padding: 15px;
+            border: 2px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            resize: vertical;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        .textarea-input:focus {
+            border-color: #2563eb;
+        }
+        .counter-panel {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #f1f5f9;
+            padding: 12px 20px;
+            border-radius: 8px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        .word-warning {
+            color: #ef4444;
+            font-size: 0.9rem;
+        }
+        .word-success {
+            color: #10b981;
+            font-size: 0.9rem;
+        }
+        #submit-msg {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e0f2fe;
+            color: #0369a1;
+            border-radius: 8px;
+            display: none;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🎓 IELTS Academy</div>
+        <ul class="menu">
+            <li><a href="../index.html">หน้าแรก</a></li>
+            <li><a href="roadmap.html">Roadmap</a></li>
+            <li><a href="vocabulary.html">Vocabulary</a></li>
+            <li><a href="listening.html">Listening</a></li>
+            <li><a href="reading.html">Reading</a></li>
+            <li><a href="writing.html" class="active">Writing</a></li>
+            <li><a href="speaking.html">Speaking</a></li>
+        </ul>
+    </nav>
+
+    <div class="container writing-container">
+        <div class="card">
+            <h1>✍️ IELTS Writing Practice (Task 2)</h1>
+            <p style="color: #64748b; margin-bottom: 25px;">ฝึกพิมพ์เขียนเรียงความตามหัวข้อที่กำหนด ระบบจะช่วยคำนวณจำนวนคำให้อัตโนมัติ</p>
+
+            <div class="prompt-box">
+                <h3>📋 Essay Topic:</h3>
+                <p><strong>"In many countries, government investment in arts and culture is decreasing, while funding for science and technology is increasing. Do you think this is a positive or negative development?"</strong></p>
+                <p style="margin-top: 10px; font-size: 0.9rem; color: #6b7280;"><em>Write at least 250 words. Spend about 40 minutes on this task.</em></p>
+            </div>
+
+            <form id="writing-form">
+                <textarea id="essay-input" class="textarea-input" placeholder="Start typing your essay here..."></textarea>
+                
+                <div class="counter-panel">
+                    <div>Word Count: <span id="word-count-number">0</span></div>
+                    <div id="word-status" class="word-warning">⚠️ จำนวนคำยังไม่ครบ (เป้าหมายอย่างน้อย 250 คำ)</div>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%; padding: 12px; font-size: 1.1rem; margin-top: 20px;">บันทึกและส่งร่างเรียงความ</button>
+            </form>
+
+            <div id="submit-msg">
+                🎉 <strong>บันทึกบทความสำเร็จ!</strong> ระบบได้เก็บรวบรวมงานเขียนของคุณเรียบร้อยแล้ว ในอนาคตระบบ AI จะเข้ามารับช่วงตรวจแกรมมาร์และประเมิน Band Score ให้คุณตรงนี้!
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 IELTS Academy Pro. All Rights Reserved.</p>
+    </footer>
+
+    <script src="../js/writing.js"></script>
+</body>
+</html>
